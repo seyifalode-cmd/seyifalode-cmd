@@ -1,26 +1,29 @@
-# Oluwaseyi Michael Falode · Cybersecurity Engineer
+# Oluwaseyi Michael Falode · Cybersecurity & Cloud Security Engineer
 
-> SOC Investigation · Detection Engineering · Incident Response · Cloud Security (AWS & Azure)
+> SOC Investigation · Incident Response · Detection Engineering · Cloud Security on AWS & Azure
 
 📍 Toronto, ON, Canada · [LinkedIn](https://www.linkedin.com/in/oluwaseyi-falode-bb3b1651) · **[View Full Project Portfolio →](https://github.com/seyifalode-cmd/portfolio)**
 
-I investigate threats, build detections and respond to incidents, with a focus on cloud environments. My work covers SOC investigation and alert triage, detection engineering mapped to MITRE ATT&CK, cloud incident response on AWS and Azure, and identity security. Every project is hands-on and evidence-based: built from scratch, validated with measurable results, and honest about what was and wasn't demonstrated.
+I investigate threats, respond to incidents and build detections across AWS and Azure. My work covers SOC alert triage and investigation, the full incident response lifecycle (detection, containment, eradication, recovery and lessons learned), detection engineering mapped to MITRE ATT&CK, and securing cloud identity and infrastructure. Every project is hands-on and evidence-based: built from scratch, validated with measurable results, and honest about what was and wasn't demonstrated.
 
 ---
 
 ## What I Work With
 
-**SOC Investigation & Incident Response**
-Alert-to-Incident Triage · Timeline Reconstruction · Log Analysis · Threat Hunting · Containment & Recovery Verification · Case Management (Jira) · IR Playbooks · KQL · SPL · XQL · jq · PowerShell (Get-WinEvent) · Sysmon · Windows Event Logs · Sysinternals
+**SOC Investigation & Threat Hunting**
+Alert-to-Incident Triage · Log Analysis · Timeline Reconstruction · Threat Hunting · KQL · SPL · XQL · jq · Sysmon · Windows Event Logs · PowerShell (Get-WinEvent) · Sysinternals · Jira Case Management
 
-**Detection Engineering & Threat Detection**
-MITRE ATT&CK · Sigma Rules · Detection-as-Code · Behavioural Detections · Microsoft Sentinel · Splunk · Elastic SIEM · Palo Alto Cortex XSIAM / XDR · CrowdStrike Falcon · EDR · SOAR Playbooks · Python
+**Incident Response**
+NIST SP 800-61 IR Lifecycle · Cloud Incident Response (AWS & Azure) · Compromised Credential Response · Containment, Eradication & Recovery Verification · Evidence Preservation · Root Cause Analysis · IR Playbooks · SOAR Automation · Automated EC2 Isolation
+
+**Detection Engineering**
+MITRE ATT&CK · Sigma Rules · Detection-as-Code · Behavioural Detections · Microsoft Sentinel · Splunk · Elastic SIEM · Palo Alto Cortex XSIAM / XDR · CrowdStrike Falcon · EDR · Python
 
 **Cloud Security (AWS & Azure)**
-AWS CloudTrail · GuardDuty · EventBridge · IAM · Microsoft Entra ID · Conditional Access · Zero Trust · Defender for Cloud · Azure Activity Logs · Key Vault · Wiz CNAPP · Container Security (Trivy · OPA Gatekeeper · Falco)
+AWS CloudTrail · GuardDuty · IAM · EventBridge · Microsoft Entra ID · Conditional Access · Zero Trust · Defender for Cloud · Azure Activity Logs · Key Vault · Wiz CNAPP · Container Security (Trivy · OPA Gatekeeper · Falco)
 
-**Supporting Skills: Infrastructure & Automation**
-AWS · Azure · Terraform · Ansible · Docker · Kubernetes · Jenkins CI/CD · Bash
+**Cloud Infrastructure**
+AWS (EC2 · S3 · Lambda · VPC · ALB · Auto Scaling · RDS · Route 53) · Azure · Terraform · Ansible · Docker · Kubernetes · Jenkins CI/CD · Bash
 
 ---
 
@@ -52,6 +55,13 @@ AWS · Azure · Terraform · Ansible · Docker · Kubernetes · Jenkins CI/CD ·
 - [soc-endpoint-investigation-lab](https://github.com/seyifalode-cmd/soc-endpoint-investigation-lab) — Windows 11 · Sysmon Event IDs 1/3/11/22 · PowerShell timelines · 3 Sigma rules · T1033 · T1016 · T1059.001
 - [azure-activity-sentinel-detection-lab](https://github.com/seyifalode-cmd/azure-activity-sentinel-detection-lab) — Microsoft Sentinel · Azure Activity Logs · KQL query library · scheduled analytics rule · incident triage
 
+### Incident Response
+- [aws-cloudtrail-breach-investigation](https://github.com/seyifalode-cmd/aws-cloudtrail-breach-investigation) — Stolen AWS credential investigation · containment, eradication and recovery playbook
+- [wiz-paloalto-cloud-ir-playbook](https://github.com/seyifalode-cmd/wiz-paloalto-cloud-ir-playbook) — 5-phase cloud IR: detection → containment (T+9 min) → investigation → eradication → recovery
+- [soc-identity-investigation-lab](https://github.com/seyifalode-cmd/soc-identity-investigation-lab) — Suspicious login response · session revocation · verified containment (401/403) and recovery
+- [aws-guardduty-threat-detection-pipeline](https://github.com/seyifalode-cmd/aws-guardduty-threat-detection-pipeline) — Automated EC2 isolation on HIGH-severity GuardDuty findings
+- [soar-playbooks](https://github.com/seyifalode-cmd/soar-playbooks) — Phishing, suspicious login, malware isolation and cloud misconfiguration response playbooks
+
 ### Detection Engineering & Threat Detection
 - [process-injection-detection-lab](https://github.com/seyifalode-cmd/process-injection-detection-lab) — Windows process injection (T1055) · Sysinternals · Sysmon Event IDs 8/10 · Splunk SPL and KQL detections
 - [operation-forager-detection-lab](https://github.com/seyifalode-cmd/operation-forager-detection-lab) — Malware-free intrusion simulation · 51,225 synthetic log events · 4 behavioural detections · 3 structural shapes · 4/4 validated · zero false positives · Python standard library only
@@ -65,17 +75,12 @@ AWS · Azure · Terraform · Ansible · Docker · Kubernetes · Jenkins CI/CD ·
 - [entra-conditional-access-lab](https://github.com/seyifalode-cmd/entra-conditional-access-lab) — Microsoft Entra ID Premium P2 · 5 Conditional Access policies · MFA · geo-blocking · Intune device compliance · vendor restriction · Graph API JSON · PowerShell deployment
 - [azure-cloud-security-lab](https://github.com/seyifalode-cmd/azure-cloud-security-lab) — Entra ID · RBAC · Defender for Cloud · Microsoft Sentinel · KQL
 
-### Cloud Security & Incident Response
+### Cloud Security
 - [wiz-paloalto-cloud-ir-playbook](https://github.com/seyifalode-cmd/wiz-paloalto-cloud-ir-playbook) — Wiz Toxic Combination detection · Palo Alto Cortex XDR · cloud incident response
 - [k8s-container-security-pipeline](https://github.com/seyifalode-cmd/k8s-container-security-pipeline) — Trivy · OPA Gatekeeper · Falco · three-layer Kubernetes security pipeline
 - [azure-key-vault-lab](https://github.com/seyifalode-cmd/azure-key-vault-lab) — Azure Key Vault access models · RBAC vs access policy · purge protection · secrets management
 
-### Infrastructure & DevOps Foundations
-
-<details>
-<summary>Cloud infrastructure, containers, CI/CD and configuration management projects (click to expand)</summary>
-
-#### Cloud Infrastructure (AWS & Azure)
+### Cloud Infrastructure (AWS & Azure)
 - [aws-terraform-ec2-iac](https://github.com/seyifalode-cmd/aws-terraform-ec2-iac) — EC2 provisioning with Terraform IaC
 - [aws-serverless-web-lambda](https://github.com/seyifalode-cmd/aws-serverless-web-lambda) — Serverless web application on AWS Lambda
 - [disaster-recovery-strategy-aws](https://github.com/seyifalode-cmd/disaster-recovery-strategy-aws) — AWS multi-region DR strategy
@@ -83,6 +88,11 @@ AWS · Azure · Terraform · Ansible · Docker · Kubernetes · Jenkins CI/CD ·
 - [terraform-remote-state-s3](https://github.com/seyifalode-cmd/terraform-remote-state-s3) — Remote Terraform state in S3
 - [modular-webserver-infrastructure](https://github.com/seyifalode-cmd/modular-webserver-infrastructure) — Modular Terraform web infrastructure
 - [python-appserver-provisioner](https://github.com/seyifalode-cmd/python-appserver-provisioner) — EC2 Python app server via Terraform + Ansible
+
+### DevOps & Automation
+
+<details>
+<summary>Containers, Kubernetes, CI/CD and configuration management projects (click to expand)</summary>
 
 #### Kubernetes & Containers
 - [spring-boot-k8s-vulnerability-remediation](https://github.com/seyifalode-cmd/spring-boot-k8s-vulnerability-remediation) — Hardened Spring Boot container (non-root, JRE-only) on Kubernetes
