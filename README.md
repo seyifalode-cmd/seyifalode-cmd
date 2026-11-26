@@ -23,7 +23,7 @@ Jenkins (multi-node, pipelines, Groovy libraries) · Python CD · Infrastructure
 Detection Engineering · MITRE ATT&CK · Sigma Rules · GuardDuty · EventBridge · Lambda · CloudTrail · Microsoft Entra ID · Conditional Access · Zero Trust · CrowdStrike Falcon · Splunk · Microsoft Sentinel · Elastic SIEM · SOC Monitoring · Threat Hunting · EDR
 
 **SOC Investigation & Response**
-KQL (Sentinel · Azure Data Explorer) · Azure Activity Logs · Sysmon · Windows Event Logs · PowerShell (Get-WinEvent) · Sysinternals · Alert-to-Incident Triage · Timeline Reconstruction · Jira Case Management · Containment & Recovery Verification · Python
+KQL (Sentinel · Azure Data Explorer) · AWS CloudTrail · jq · XQL (Cortex XSIAM) · Azure Activity Logs · Sysmon · Windows Event Logs · PowerShell (Get-WinEvent) · Sysinternals · Alert-to-Incident Triage · Timeline Reconstruction · Jira Case Management · Containment & Recovery Verification · Python
 
 ---
 
@@ -31,6 +31,7 @@ KQL (Sentinel · Azure Data Explorer) · Azure Activity Logs · Sysmon · Window
 
 | Project | What It Is |
 |---------|-----------|
+| [**AWS CloudTrail Breach Investigation**](https://github.com/seyifalode-cmd/aws-cloudtrail-breach-investigation) | Real AWS breach investigated for $0 with the AWS CLI and jq: timeline from raw CloudTrail JSON, IP-to-identity pivot, proof that a Lambda role's temporary key was stolen and reused from an external Mac 102 seconds later, response playbook, and an XQL detection |
 | [**SOC Identity Investigation Lab**](https://github.com/seyifalode-cmd/soc-identity-investigation-lab) | Suspicious login to verified recovery: KQL timeline reconstruction, Jira case ownership, a sequence-based Python detector (10/10 scenarios passed), duplicate-safe alert replay, and verified containment (401/403) and recovery |
 | [**SOC Endpoint Investigation Lab**](https://github.com/seyifalode-cmd/soc-endpoint-investigation-lab) | Windows 11 endpoint instrumented with Sysmon: process lineage, file/network/DNS telemetry, a found-and-fixed collection gap, scoped timelines, and 3 ATT&CK-mapped Sigma rules checked against 24 synthetic test cases |
 | [**Azure Activity Sentinel Detection Lab**](https://github.com/seyifalode-cmd/azure-activity-sentinel-detection-lab) | Microsoft Sentinel scheduled analytics rule on Azure Activity Logs: KQL hunting, event timeline reconstruction, two alert-to-incident investigations closed with documented benign-positive rationale, cost-guarded lab |
@@ -49,6 +50,7 @@ KQL (Sentinel · Azure Data Explorer) · Azure Activity Logs · Sysmon · Window
 ## Project Categories
 
 ### SOC Investigation & Incident Triage
+- [aws-cloudtrail-breach-investigation](https://github.com/seyifalode-cmd/aws-cloudtrail-breach-investigation) — AWS CloudTrail · AWS CLI · jq · IP-to-identity pivot · stolen STS key proof · XQL detection · response playbook
 - [soc-identity-investigation-lab](https://github.com/seyifalode-cmd/soc-identity-investigation-lab) — Suspicious login investigation · KQL · Jira case management · Python detector · alert replay · containment & recovery verified
 - [soc-endpoint-investigation-lab](https://github.com/seyifalode-cmd/soc-endpoint-investigation-lab) — Windows 11 · Sysmon Event IDs 1/3/11/22 · PowerShell timelines · 3 Sigma rules · T1033 · T1016 · T1059.001
 - [azure-activity-sentinel-detection-lab](https://github.com/seyifalode-cmd/azure-activity-sentinel-detection-lab) — Microsoft Sentinel · Azure Activity Logs · KQL query library · scheduled analytics rule · incident triage
@@ -108,9 +110,6 @@ KQL (Sentinel · Azure Data Explorer) · Azure Activity Logs · Sysmon · Window
 
 ### Lab Environment
 - [ubuntu-24.04-on-apple-silicon-using-utm](https://github.com/seyifalode-cmd/ubuntu-24.04-on-apple-silicon-using-utm) — Ubuntu 24.04 VM on Apple Silicon with UTM
-
----
-
 
 ---
 
