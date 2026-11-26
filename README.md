@@ -1,29 +1,26 @@
-# Oluwaseyi Michael Falode · Cloud & Cybersecurity Engineer
+# Oluwaseyi Michael Falode · Cybersecurity Engineer
 
-> Building secure, scalable cloud infrastructure — and hunting the threats that target it.
+> SOC Investigation · Detection Engineering · Incident Response · Cloud Security (AWS & Azure)
 
-📍 Toronto, Canada · [LinkedIn](https://www.linkedin.com/in/oluwaseyi-falode-bb3b1651) · **[View Full Project Portfolio →](https://github.com/seyifalode-cmd/portfolio)**
+📍 Toronto, ON, Canada · [LinkedIn](https://www.linkedin.com/in/oluwaseyi-falode-bb3b1651) · **[View Full Project Portfolio →](https://github.com/seyifalode-cmd/portfolio)**
 
-I work across the full cloud security stack: SOC investigation and incident triage, detection engineering and threat modelling, identity security and Zero Trust architecture, cloud-native security pipelines, and security automation. My projects are hands-on — built from scratch, validated with measurable results, and documented honestly: what was demonstrated, what wasn't, and the evidence behind each claim.
+I investigate threats, build detections and respond to incidents, with a focus on cloud environments. My work covers SOC investigation and alert triage, detection engineering mapped to MITRE ATT&CK, cloud incident response on AWS and Azure, and identity security. Every project is hands-on and evidence-based: built from scratch, validated with measurable results, and honest about what was and wasn't demonstrated.
 
 ---
 
 ## What I Work With
 
-**Cloud & Infrastructure**
-AWS · Azure · Terraform · Ansible · EC2 · S3 · Lambda · Key Vault · Auto Scaling · Load Balancers
+**SOC Investigation & Incident Response**
+Alert-to-Incident Triage · Timeline Reconstruction · Log Analysis · Threat Hunting · Containment & Recovery Verification · Case Management (Jira) · IR Playbooks · KQL · SPL · XQL · jq · PowerShell (Get-WinEvent) · Sysmon · Windows Event Logs · Sysinternals
 
-**Containers & Orchestration**
-Kubernetes · Docker · Docker Compose · Docker Swarm · Spring Boot on K8s
+**Detection Engineering & Threat Detection**
+MITRE ATT&CK · Sigma Rules · Detection-as-Code · Behavioural Detections · Microsoft Sentinel · Splunk · Elastic SIEM · Palo Alto Cortex XSIAM / XDR · CrowdStrike Falcon · EDR · SOAR Playbooks · Python
 
-**CI/CD & Automation**
-Jenkins (multi-node, pipelines, Groovy libraries) · Python CD · Infrastructure as Code
+**Cloud Security (AWS & Azure)**
+AWS CloudTrail · GuardDuty · EventBridge · IAM · Microsoft Entra ID · Conditional Access · Zero Trust · Defender for Cloud · Azure Activity Logs · Key Vault · Wiz CNAPP · Container Security (Trivy · OPA Gatekeeper · Falco)
 
-**Security & Threat Detection**
-Detection Engineering · MITRE ATT&CK · Sigma Rules · GuardDuty · EventBridge · Lambda · CloudTrail · Microsoft Entra ID · Conditional Access · Zero Trust · CrowdStrike Falcon · Splunk · Microsoft Sentinel · Elastic SIEM · SOC Monitoring · Threat Hunting · EDR
-
-**SOC Investigation & Response**
-KQL (Sentinel · Azure Data Explorer) · AWS CloudTrail · jq · XQL (Cortex XSIAM) · Azure Activity Logs · Sysmon · Windows Event Logs · PowerShell (Get-WinEvent) · Sysinternals · Alert-to-Incident Triage · Timeline Reconstruction · Jira Case Management · Containment & Recovery Verification · Python
+**Supporting Skills: Infrastructure & Automation**
+AWS · Azure · Terraform · Ansible · Docker · Kubernetes · Jenkins CI/CD · Bash
 
 ---
 
@@ -71,18 +68,23 @@ KQL (Sentinel · Azure Data Explorer) · AWS CloudTrail · jq · XQL (Cortex XSI
 ### Cloud Security & Incident Response
 - [wiz-paloalto-cloud-ir-playbook](https://github.com/seyifalode-cmd/wiz-paloalto-cloud-ir-playbook) — Wiz Toxic Combination detection · Palo Alto Cortex XDR · cloud incident response
 - [k8s-container-security-pipeline](https://github.com/seyifalode-cmd/k8s-container-security-pipeline) — Trivy · OPA Gatekeeper · Falco · three-layer Kubernetes security pipeline
+- [azure-key-vault-lab](https://github.com/seyifalode-cmd/azure-key-vault-lab) — Azure Key Vault access models · RBAC vs access policy · purge protection · secrets management
 
-### Cloud Infrastructure (AWS & Azure)
+### Infrastructure & DevOps Foundations
+
+<details>
+<summary>Cloud infrastructure, containers, CI/CD and configuration management projects (click to expand)</summary>
+
+#### Cloud Infrastructure (AWS & Azure)
 - [aws-terraform-ec2-iac](https://github.com/seyifalode-cmd/aws-terraform-ec2-iac) — EC2 provisioning with Terraform IaC
 - [aws-serverless-web-lambda](https://github.com/seyifalode-cmd/aws-serverless-web-lambda) — Serverless web application on AWS Lambda
-- [azure-key-vault-lab](https://github.com/seyifalode-cmd/azure-key-vault-lab) — Azure secrets management
 - [disaster-recovery-strategy-aws](https://github.com/seyifalode-cmd/disaster-recovery-strategy-aws) — AWS multi-region DR strategy
 - [load-balanced-autoscaling-webservers](https://github.com/seyifalode-cmd/load-balanced-autoscaling-webservers) — ALB + ASG with Terraform
 - [terraform-remote-state-s3](https://github.com/seyifalode-cmd/terraform-remote-state-s3) — Remote Terraform state in S3
 - [modular-webserver-infrastructure](https://github.com/seyifalode-cmd/modular-webserver-infrastructure) — Modular Terraform web infrastructure
 - [python-appserver-provisioner](https://github.com/seyifalode-cmd/python-appserver-provisioner) — EC2 Python app server via Terraform + Ansible
 
-### Kubernetes & Containers
+#### Kubernetes & Containers
 - [spring-boot-k8s-vulnerability-remediation](https://github.com/seyifalode-cmd/spring-boot-k8s-vulnerability-remediation) — Hardened Spring Boot container (non-root, JRE-only) on Kubernetes
 - [kubernetes-rolling-deployment-demo](https://github.com/seyifalode-cmd/kubernetes-rolling-deployment-demo) — Zero-downtime K8s rolling deployments
 - [kubernetes-core-namespaces-demo](https://github.com/seyifalode-cmd/kubernetes-core-namespaces-demo) — Kubernetes namespace architecture
@@ -92,14 +94,14 @@ KQL (Sentinel · Azure Data Explorer) · AWS CloudTrail · jq · XQL (Cortex XSI
 - [ghost-blog-docker-compose](https://github.com/seyifalode-cmd/ghost-blog-docker-compose) — Ghost + MySQL via Docker Compose
 - [docker-springboot-container-build](https://github.com/seyifalode-cmd/docker-springboot-container-build) — Spring Boot Docker container build
 
-### CI/CD & Jenkins
+#### CI/CD & Jenkins
 - [jenkins-groovy-reporting-library](https://github.com/seyifalode-cmd/jenkins-groovy-reporting-library) — Jenkins Shared Library in Groovy for standardised build reports
 - [jenkins-ci-cd-springboot-docker](https://github.com/seyifalode-cmd/jenkins-ci-cd-springboot-docker) — Jenkins pipeline for Spring Boot + Docker
 - [jenkins-docker-springboot-ci](https://github.com/seyifalode-cmd/jenkins-docker-springboot-ci) — Jenkins + Docker + Maven CI for Spring Boot
 - [jenkins-multi-node-infrastructure](https://github.com/seyifalode-cmd/jenkins-multi-node-infrastructure) — Multi-node Jenkins master setup on EC2
 - [python-ci-cd-pipeline](https://github.com/seyifalode-cmd/python-ci-cd-pipeline) — Jenkins + Ansible CD pipeline for Python apps
 
-### Ansible & Configuration Management
+#### Ansible & Configuration Management
 - [ansible-control-node-provisioner](https://github.com/seyifalode-cmd/ansible-control-node-provisioner) — Provision Ansible control node on EC2
 - [ansible-managed-nodes-provisioner](https://github.com/seyifalode-cmd/ansible-managed-nodes-provisioner) — Provision managed nodes for Ansible
 - [ansible-control-node-setup](https://github.com/seyifalode-cmd/ansible-control-node-setup) — SSH key generation and control node config
@@ -107,11 +109,13 @@ KQL (Sentinel · Azure Data Explorer) · AWS CloudTrail · jq · XQL (Cortex XSI
 - [mariadb-ansible-setup](https://github.com/seyifalode-cmd/mariadb-ansible-setup) — MariaDB install and config via Ansible
 - [httpd-static-web-deployment](https://github.com/seyifalode-cmd/httpd-static-web-deployment) — Apache HTTP static site deployment via Ansible
 
-### Terraform & IaC Testing
+#### Terraform & IaC Testing
 - [terratest-infrastructure](https://github.com/seyifalode-cmd/terratest-infrastructure) — Infrastructure testing with Terratest
 
-### Lab Environment
+#### Lab Environment
 - [ubuntu-24.04-on-apple-silicon-using-utm](https://github.com/seyifalode-cmd/ubuntu-24.04-on-apple-silicon-using-utm) — Ubuntu 24.04 VM on Apple Silicon with UTM
+
+</details>
 
 ---
 
