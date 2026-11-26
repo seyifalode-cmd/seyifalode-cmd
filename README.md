@@ -83,6 +83,7 @@ KQL (Sentinel · Azure Data Explorer) · AWS CloudTrail · jq · XQL (Cortex XSI
 - [python-appserver-provisioner](https://github.com/seyifalode-cmd/python-appserver-provisioner) — EC2 Python app server via Terraform + Ansible
 
 ### Kubernetes & Containers
+- [spring-boot-k8s-vulnerability-remediation](https://github.com/seyifalode-cmd/spring-boot-k8s-vulnerability-remediation) — Hardened Spring Boot container (non-root, JRE-only) on Kubernetes
 - [kubernetes-rolling-deployment-demo](https://github.com/seyifalode-cmd/kubernetes-rolling-deployment-demo) — Zero-downtime K8s rolling deployments
 - [kubernetes-core-namespaces-demo](https://github.com/seyifalode-cmd/kubernetes-core-namespaces-demo) — Kubernetes namespace architecture
 - [kubernetes-mysql-persistent-volume-demo](https://github.com/seyifalode-cmd/kubernetes-mysql-persistent-volume-demo) — MySQL with persistent volumes on K8s
@@ -92,6 +93,7 @@ KQL (Sentinel · Azure Data Explorer) · AWS CloudTrail · jq · XQL (Cortex XSI
 - [docker-springboot-container-build](https://github.com/seyifalode-cmd/docker-springboot-container-build) — Spring Boot Docker container build
 
 ### CI/CD & Jenkins
+- [jenkins-groovy-reporting-library](https://github.com/seyifalode-cmd/jenkins-groovy-reporting-library) — Jenkins Shared Library in Groovy for standardised build reports
 - [jenkins-ci-cd-springboot-docker](https://github.com/seyifalode-cmd/jenkins-ci-cd-springboot-docker) — Jenkins pipeline for Spring Boot + Docker
 - [jenkins-docker-springboot-ci](https://github.com/seyifalode-cmd/jenkins-docker-springboot-ci) — Jenkins + Docker + Maven CI for Spring Boot
 - [jenkins-multi-node-infrastructure](https://github.com/seyifalode-cmd/jenkins-multi-node-infrastructure) — Multi-node Jenkins master setup on EC2
