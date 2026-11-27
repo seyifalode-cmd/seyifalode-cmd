@@ -32,6 +32,7 @@ AWS (EC2 · S3 · Lambda · VPC · ALB · Auto Scaling · RDS · Route 53) · Az
 | Project | What It Is |
 |---------|-----------|
 | [**AWS CloudTrail Breach Investigation**](https://github.com/seyifalode-cmd/aws-cloudtrail-breach-investigation) | Real AWS breach investigated for $0 with the AWS CLI and jq: timeline from raw CloudTrail JSON, IP-to-identity pivot, proof that a Lambda role's temporary key was stolen and reused from an external Mac 102 seconds later, response playbook, and an XQL detection |
+| [**WAF & Web Attack Detection Lab**](https://github.com/seyifalode-cmd/waf-web-attack-detection-lab) | One target behind two doors (unguarded vs a ModSecurity WAF): the WAF blocks SQL injection but misses a 50-password brute force, which is then caught from the logs (MITRE T1110) and stopped with an nginx rate limit — three layers, three jobs |
 | [**SOC Identity Investigation Lab**](https://github.com/seyifalode-cmd/soc-identity-investigation-lab) | Suspicious login to verified recovery: KQL timeline reconstruction, Jira case ownership, a sequence-based Python detector (10/10 scenarios passed), duplicate-safe alert replay, and verified containment (401/403) and recovery |
 | [**SOC Endpoint Investigation Lab**](https://github.com/seyifalode-cmd/soc-endpoint-investigation-lab) | Windows 11 endpoint instrumented with Sysmon: process lineage, file/network/DNS telemetry, a found-and-fixed collection gap, scoped timelines, and 3 ATT&CK-mapped Sigma rules checked against 24 synthetic test cases |
 | [**Azure Activity Sentinel Detection Lab**](https://github.com/seyifalode-cmd/azure-activity-sentinel-detection-lab) | Microsoft Sentinel scheduled analytics rule on Azure Activity Logs: KQL hunting, event timeline reconstruction, two alert-to-incident investigations closed with documented benign-positive rationale, cost-guarded lab |
@@ -63,6 +64,7 @@ AWS (EC2 · S3 · Lambda · VPC · ALB · Auto Scaling · RDS · Route 53) · Az
 - [soar-playbooks](https://github.com/seyifalode-cmd/soar-playbooks) — Phishing, suspicious login, malware isolation and cloud misconfiguration response playbooks
 
 ### Detection Engineering & Threat Detection
+- [waf-web-attack-detection-lab](https://github.com/seyifalode-cmd/waf-web-attack-detection-lab) — WAF (ModSecurity + OWASP CRS) · SQL injection · brute-force detection · nginx rate limiting · MITRE T1110
 - [process-injection-detection-lab](https://github.com/seyifalode-cmd/process-injection-detection-lab) — Windows process injection (T1055) · Sysinternals · Sysmon Event IDs 8/10 · Splunk SPL and KQL detections
 - [operation-forager-detection-lab](https://github.com/seyifalode-cmd/operation-forager-detection-lab) — Malware-free intrusion simulation · 51,225 synthetic log events · 4 behavioural detections · 3 structural shapes · 4/4 validated · zero false positives · Python standard library only
 - [aws-guardduty-threat-detection-pipeline](https://github.com/seyifalode-cmd/aws-guardduty-threat-detection-pipeline) — GuardDuty · EventBridge · SNS · Lambda · CloudTrail · S3 · CloudWatch · automated EC2 isolation · severity triage · forensic audit chain
